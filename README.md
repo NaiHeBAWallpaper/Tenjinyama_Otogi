@@ -1,3 +1,5 @@
+![Tenjinyama Otogi wallpaper preview](assets/loading.jpg)
+
 # Tenjinyama Otogi
 
 A Blue Archive web wallpaper for Wallpaper Engine.
